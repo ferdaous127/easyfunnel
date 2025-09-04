@@ -1,0 +1,62 @@
+[
+  {
+    "id": "demo_subscription_1",
+    "name": "Club Exclusif Premium",
+    "description": "Accès mensuel à du contenu premium et une communauté privée",
+    "price": 1900,
+    "currency": "eur",
+    "type": "subscription",
+    "downloadable": false,
+    "active": true,
+    "features": [
+      "Contenu régulier et mis à jour",
+      "Accès à une communauté privée",
+      "Gain de temps grâce aux ressources exclusives",
+      "Support prioritaire",
+      "Webinaires mensuels exclusifs"
+    ],
+    "recurring": {
+      "interval": "month",
+      "interval_count": 1
+    },
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "demo_course_1",
+    "name": "Formation Complète Marketing",
+    "description": "Formation vidéo complète sur le marketing digital",
+    "price": 9900,
+    "currency": "eur",
+    "type": "course",
+    "downloadable": false,
+    "active": true,
+    "features": [
+      "20 heures de vidéo",
+      "Accès à vie",
+      "Certificat de completion",
+      "Support par email"
+    ],
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "demo_ebook_1",
+    "name": "Guide Marketing Digital",
+    "description": "Un guide complet pour maîtriser le marketing digital",
+    "price": 2900,
+    "currency": "eur",
+    "type": "ebook",
+    "fileUrl": "/downloads/marketing-guide.pdf",
+    "downloadable": true,
+    "active": true,
+    "features": [
+      "150 pages de contenu exclusif",
+      "Stratégies éprouvées",
+      "Cas d'études concrets",
+      "Modèles de campagnes"
+    ],
+    "created_at": "2025-08-12T00:00:00Z",
+    "updated_at": "2025-08-20T00:00:00Z"
+  }
+]

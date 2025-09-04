@@ -1,0 +1,76 @@
+[
+  {
+    "id": "4",
+    "title": "promo incroyable",
+    "slug": "promo-incroyable",
+    "content": "\n<div style=\"background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 80px 40px; text-align: center; border-radius: 15px; margin-bottom: 40px;\">\n  <h1 style=\"font-size: 48px; margin-bottom: 20px; font-weight: bold;\">promo incroyable</h1>\n  <p style=\"font-size: 20px; margin-bottom: 30px; opacity: 0.9;\">découvrir nos promos</p>\n  <button style=\"background: #ff6b6b; color: white; padding: 15px 40px; border: none; border-radius: 50px; font-size: 18px; font-weight: bold; cursor: pointer;\">Commencer maintenant</button>\n</div>",
+    "published": false,
+    "views": 16,
+    "conversions": 0,
+    "conversionRate": 0,
+    "created_at": "2025-08-20T12:37:22.051Z",
+    "updated_at": "2025-08-22T16:47:18.925Z",
+    "sections": [
+      {
+        "id": "1",
+        "type": "hero",
+        "title": "promo incroyable",
+        "text": "découvrir nos promos",
+        "buttonText": "Commencer maintenant"
+      }
+    ],
+    "editorMode": "sections"
+  },
+  {
+    "id": "5",
+    "title": "organisation voyage",
+    "slug": "organisation-voyage",
+    "content": "\n<div style=\"background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 80px 40px; text-align: center; border-radius: 15px; margin-bottom: 40px;\">\n  <h1 style=\"font-size: 48px; margin-bottom: 20px; font-weight: bold;\">xfdcvhjhn</h1>\n  <p style=\"font-size: 20px; margin-bottom: 30px; opacity: 0.9;\">vghjk kljok</p>\n  <button style=\"background: #ff6b6b; color: white; padding: 15px 40px; border: none; border-radius: 50px; font-size: 18px; font-weight: bold; cursor: pointer;\">Commencer maintenant</button>\n</div>",
+    "published": false,
+    "views": 98,
+    "conversions": 0,
+    "conversionRate": 0,
+    "created_at": "2025-08-20T14:38:29.578Z",
+    "updated_at": "2025-08-22T15:11:24.053Z",
+    "isNewPage": false,
+    "sections": [
+      {
+        "id": "1",
+        "type": "hero",
+        "title": "xfdcvhjhn",
+        "text": "vghjk kljok",
+        "buttonText": "Commencer maintenant"
+      }
+    ],
+    "editorMode": "sections"
+  },
+  {
+    "id": "6",
+    "title": "Strategies",
+    "slug": "strategies",
+    "content": "\n<div style=\"background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 80px 40px; text-align: center; border-radius: 15px; margin-bottom: 40px;\">\n  <h1 style=\"font-size: 48px; margin-bottom: 20px; font-weight: bold;\">⚡ Rejoignez notre club exclusif et accédez à du contenu premium chaque mois</h1>\n  <p style=\"font-size: 20px; margin-bottom: 30px; opacity: 0.9;\">📚 Contenu régulier et mis à jour\n🎥 Accès à une communauté privée\n⏱️ Gain de temps grâce aux ressources exclusives</p>\n  <button style=\"background: #ff6b6b; color: white; padding: 15px 40px; border: none; border-radius: 50px; font-size: 18px; font-weight: bold; cursor: pointer;\">Je m’abonne maintenant </button>\n</div>\n\n\n<div style=\"text-align: center; padding: 60px 40px;\">\n  <h2 style=\"margin-bottom: 50px; font-size: 36px; color: #2c3e50;\">Tarifs</h2>\n  <div style=\"background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 50px; border-radius: 20px; max-width: 400px; margin: 0 auto;\">\n    <h3 style=\"font-size: 28px; margin-bottom: 20px;\">Plan Premium</h3>\n    <div style=\"margin-bottom: 30px;\">\n      <span style=\"font-size: 48px; font-weight: bold;\">💰 Seulement 15 €/mois </span>\n      <span style=\"font-size: 18px; opacity: 0.8;\">/mois</span>\n    </div>\n    <p style=\"margin-bottom: 30px; opacity: 0.9;\">sans engagement.</p>\n    \n  </div>\n</div>",
+    "published": true,
+    "views": 0,
+    "conversions": 0,
+    "conversionRate": 0,
+    "created_at": "2025-09-03T15:48:24.046Z",
+    "updated_at": "2025-09-04T12:05:06.188Z",
+    "sections": [
+      {
+        "id": "1",
+        "type": "hero",
+        "title": "⚡ Rejoignez notre club exclusif et accédez à du contenu premium chaque mois",
+        "text": "📚 Contenu régulier et mis à jour\n🎥 Accès à une communauté privée\n⏱️ Gain de temps grâce aux ressources exclusives",
+        "buttonText": "Je m’abonne maintenant "
+      },
+      {
+        "id": "1756915650499",
+        "type": "pricing",
+        "title": "Tarifs",
+        "text": "sans engagement.",
+        "price": "💰 Seulement 15 €/mois "
+      }
+    ],
+    "editorMode": "sections"
+  }
+]

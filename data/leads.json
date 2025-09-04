@@ -1,0 +1,47 @@
+[
+  {
+    "id": "lead_1755692876784_kph7v0c7l",
+    "name": "Ferdaous idrissi",
+    "email": "idrissi.ferdaous.2003@gmail.com",
+    "page_id": "1",
+    "page_title": "Page de vente principale",
+    "created_at": "2025-08-20T12:27:56.784Z",
+    "source": "newsletter_signup"
+  },
+  {
+    "id": "lead_1755693691473_5ifsjc71s",
+    "name": "kholoud idrissi",
+    "email": "idrissi.kholoud2006@gmail.com",
+    "page_id": "3",
+    "page_title": "Page de contact",
+    "created_at": "2025-08-20T12:41:31.473Z",
+    "source": "newsletter_signup"
+  },
+  {
+    "id": "lead_1756917575724_3bnajrw9a",
+    "name": "ferdaous",
+    "email": "idrissi.ferdaous.2003@gmail.com",
+    "page_id": "6",
+    "page_title": "Strategies",
+    "created_at": "2025-09-03T16:39:35.724Z",
+    "source": "button_click"
+  },
+  {
+    "id": "lead_1756917675735_iht7h41lk",
+    "name": "ferdaous",
+    "email": "idrissi.ferdaous.2003@gmail.com",
+    "page_id": "6",
+    "page_title": "Strategies",
+    "created_at": "2025-09-03T16:41:15.735Z",
+    "source": "button_click"
+  },
+  {
+    "id": "lead_1756932477044_uf1jm2y3m",
+    "name": "aya alaoui",
+    "email": "aya@gmail.com",
+    "page_id": "6",
+    "page_title": "Strategies",
+    "created_at": "2025-09-03T20:47:57.044Z",
+    "source": "button_click"
+  }
+]

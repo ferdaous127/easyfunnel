@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1",
+    "name": "Newsletter Janvier 2024",
+    "subject": "Nouveautés et offres spéciales du mois",
+    "content": "<div>Contenu de la newsletter...</div>",
+    "status": "sent",
+    "recipients": [
+      "marie.dubois@example.com",
+      "pierre.martin@example.com",
+      "sophie.laurent@example.com"
+    ],
+    "openRate": 34,
+    "clickRate": 7.1,
+    "createdAt": "2024-01-15T10:30:00Z",
+    "sentAt": "2024-01-15T14:00:00Z"
+  },
+  {
+    "id": "1755693168265",
+    "name": "aout 2025",
+    "subject": "Nouvelles fonctionnalités!!!",
+    "content": "\n      <div style=\"max-width: 600px; margin: 0 auto; font-family: Arial, sans-serif; padding: 20px;\">\n        <h1 style=\"color: #333; margin-bottom: 20px;\">Bienvenue à notre communauté</h1>\n        <p style=\"color: #666; line-height: 1.6; margin-bottom: 20px;\">\n          on est ravi de vous contacter\n        </p>\n        <div style=\"text-align: center; margin: 30px 0;\">\n          <a href=\"http://malak00.localhost:3000/p/malak00/vente-principale\" style=\"background: #7c3aed; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; display: inline-block;\">\n            Découvrir nos services\n          </a>\n        </div>\n        <p style=\"color: #999; font-size: 12px; text-align: center;\">\n          Vous recevez cet email car vous êtes inscrit à notre newsletter.<br><a href=\"#\" style=\"color: #999;\">Se désabonner</a>\n        </p>\n      </div>\n    ",
+    "status": "sent",
+    "recipients": [
+      "idrissi.ferdaous.2003@gmail.com"
+    ],
+    "createdAt": "2025-08-20T12:32:48.265Z",
+    "sentAt": "2025-08-20T12:32:52.629Z",
+    "openRate": 39,
+    "clickRate": 8
+  },
+  {
+    "id": "1755693815965",
+    "name": "contact",
+    "subject": "plus d'informations",
+    "content": "\n      <div style=\"max-width: 600px; margin: 0 auto; font-family: Arial, sans-serif; padding: 20px;\">\n        <h1 style=\"color: #333; margin-bottom: 20px;\">bienvenue</h1>\n        <p style=\"color: #666; line-height: 1.6; margin-bottom: 20px;\">\n          on est ravi de vous contacter\n        </p>\n        <div style=\"text-align: center; margin: 30px 0;\">\n          <a href=\"http://malak00.localhost:3000/p/malak00/contact\" style=\"background: #7c3aed; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; display: inline-block;\">\n            Découvrir nos services\n          </a>\n        </div>\n        <p style=\"color: #999; font-size: 12px; text-align: center;\">\n          Vous recevez cet email car vous êtes inscrit à notre newsletter.<br><a href=\"#\" style=\"color: #999;\">Se désabonner</a>\n        </p>\n      </div>\n    ",
+    "status": "sending",
+    "recipients": [
+      "idrissi.kholoud2006@gmail.com"
+    ],
+    "createdAt": "2025-08-20T12:43:35.965Z"
+  }
+]
